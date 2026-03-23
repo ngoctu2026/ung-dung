@@ -1,0 +1,25 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="OnRibbonLoad">
+  <ribbon>
+    <tabs>
+      <tab id="tabTheThucVanBan" label="Thể thức văn bản">
+        <group id="groupMauNhanh" label="Mẫu nhanh">
+          <button id="btnMauCongVan"
+                  label="Công văn"
+                  size="large"
+                  imageMso="FileNew"
+                  onAction="OnInsertMauCongVan"/>
+          <button id="btnMauThongBao"
+                  label="Thông báo"
+                  size="large"
+                  imageMso="NewsflashInsert"
+                  onAction="OnInsertMauThongBao"/>
+          <button id="btnMauBienBan"
+                  label="Biên bản"
+                  size="large"
+                  imageMso="TableInsert"
+                  onAction="OnInsertMauBienBan"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
