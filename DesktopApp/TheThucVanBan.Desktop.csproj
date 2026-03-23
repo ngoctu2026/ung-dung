@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>TheThucVanBan.Desktop</AssemblyName>
+    <RootNamespace>TheThucVanBan.Desktop</RootNamespace>
+  </PropertyGroup>
+</Project>
